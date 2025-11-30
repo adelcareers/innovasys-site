@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InnovaSys | High-Security Cloud Consulting</title>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Load Tailwind Config -->
+    <script src="js/config.js"></script>
+</head>
+<body class="bg-brand-grey antialiased selection:bg-brand-sky selection:text-brand-navy">
+
+    <!-- NAVBAR SECTION -->
+    <nav class="fixed w-full z-50 top-0 bg-brand-navy/90 backdrop-blur-md border-b border-white/10 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 cursor-pointer group">
+                    <span class="text-2xl font-bold text-white tracking-tight group-hover:text-brand-sky transition-colors">
+                        Innova<span class="text-brand-blue">Sys</span>
+                    </span>
+                </div>
+                <!-- Desktop Menu -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#capabilities" class="text-slate-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">Capabilities</a>
+                        <a href="#accelerators" class="text-slate-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">Accelerators</a>
+                        <a href="#industries" class="text-slate-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">Industries</a>
+                        <a href="#methodology" class="text-slate-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">Methodology</a>
+                        <a href="#" class="bg-brand-blue hover:bg-blue-600 text-white px-5 py-2.5 rounded-lg text-sm font-semibold transition-all shadow-lg shadow-blue-900/20 hover:shadow-blue-600/30 ml-4">Contact</a>
+                    </div>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="-mr-2 flex md:hidden">
+                    <button type="button" onclick="toggleMobileMenu()" class="inline-flex items-center justify-center p-2 rounded-md text-slate-400 hover:text-white hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white">
+                        <span class="sr-only">Open main menu</span>
+                        <i class="ph ph-list text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="hidden md:hidden bg-brand-navy border-b border-slate-800" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#capabilities" class="text-slate-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Capabilities</a>
+                <a href="#accelerators" class="text-slate-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Accelerators</a>
+                <a href="#industries" class="text-slate-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Industries</a>
+                <a href="#methodology" class="text-slate-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Methodology</a>
+                <a href="#" class="text-brand-sky block px-3 py-2 rounded-md text-base font-bold">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 bg-hero-gradient overflow-hidden">
+        <div class="absolute top-0 left-1/2 w-full -translate-x-1/2 h-full overflow-hidden pointer-events-none z-0">
+            <div class="absolute -top-24 right-0 w-[500px] h-[500px] bg-brand-blue/10 rounded-full blur-3xl filter opacity-50"></div>
+            <div class="absolute top-1/2 left-0 w-[300px] h-[300px] bg-brand-sky/10 rounded-full blur-3xl filter opacity-30"></div>
+            <div class="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20 mix-blend-soft-light"></div>
+        </div>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center lg:text-left">
+            <div class="lg:grid lg:grid-cols-12 lg:gap-8 items-center">
+                <div class="sm:text-center md:max-w-2xl md:mx-auto lg:col-span-7 lg:text-left">
+                    <div class="inline-flex items-center px-3 py-1 rounded-full border border-brand-blue/30 bg-brand-blue/10 mb-6">
+                        <span class="flex h-2 w-2 rounded-full bg-brand-sky mr-2 animate-pulse"></span>
+                        <span class="text-xs font-semibold uppercase tracking-wide text-brand-sky">SOC2 & HIPAA Compliant Architects</span>
+                    </div>
+                    <h1 class="text-4xl tracking-tight font-extrabold text-white sm:text-5xl md:text-6xl lg:text-6xl">
+                        Secure Cloud Transformation for the 
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-sky to-brand-blue block mt-2">Regulated Enterprise</span>
+                    </h1>
+                    <p class="mt-6 text-base text-slate-300 sm:mt-5 sm:text-lg sm:max-w-xl sm:mx-auto md:mt-5 md:text-xl lg:mx-0 font-light">
+                        We engineer resilient, compliant cloud infrastructure for finance, healthcare, and government. Speed without compromise.
+                    </p>
+                    <div class="mt-8 sm:max-w-lg sm:mx-auto sm:text-center lg:text-left lg:mx-0 flex flex-col sm:flex-row gap-4">
+                        <a href="#accelerators" class="inline-flex justify-center items-center px-8 py-3.5 border border-transparent text-base font-semibold rounded-lg text-white bg-brand-blue hover:bg-blue-500 hover:shadow-glow transition-all duration-200">
+                            View Accelerators <i class="ph-bold ph-arrow-right ml-2"></i>
+                        </a>
+                        <a href="#" class="inline-flex justify-center items-center px-8 py-3.5 border border-slate-600 text-base font-medium rounded-lg text-slate-300 hover:bg-white/5 hover:text-white hover:border-slate-400 transition-all duration-200">
+                            <i class="ph-bold ph-user-circle mr-2"></i> Contact Architect
+                        </a>
+                    </div>
+                    <div class="mt-10 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center sm:justify-start gap-6 text-slate-400 text-sm">
+                        <span>Trusted by leaders in:</span>
+                        <div class="flex gap-6 opacity-70 grayscale hover:grayscale-0 transition-all">
+                            <span class="flex items-center gap-1"><i class="ph-fill ph-bank text-lg"></i> FinTech</span>
+                            <span class="flex items-center gap-1"><i class="ph-fill ph-first-aid text-lg"></i> HealthCare</span>
+                            <span class="flex items-center gap-1"><i class="ph-fill ph-shield-check text-lg"></i> GovTech</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-12 relative sm:max-w-lg sm:mx-auto lg:mt-0 lg:max-w-none lg:mx-0 lg:col-span-5 lg:flex lg:items-center">
+                    <div class="relative mx-auto w-full rounded-lg shadow-2xl lg:max-w-md">
+                        <div class="relative block w-full bg-brand-navy rounded-xl overflow-hidden border border-slate-700 shadow-2xl">
+                             <div class="bg-slate-800 px-4 py-2 flex gap-2 items-center border-b border-slate-700">
+                                <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                                <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                                <div class="w-3 h-3 rounded-full bg-green-500"></div>
+                                <span class="text-xs text-slate-400 ml-2 font-mono">deployment-config.yaml</span>
+                             </div>
+                             <div class="p-6 font-mono text-sm text-slate-300 space-y-2 opacity-90">
+                                <div class="flex"><span class="text-brand-blue mr-2">apiVersion:</span> <span class="text-emerald-400">v1</span></div>
+                                <div class="flex"><span class="text-brand-blue mr-2">kind:</span> <span class="text-emerald-400">SecurePod</span></div>
+                                <div class="flex"><span class="text-brand-blue mr-2">metadata:</span></div>
+                                <div class="pl-4 flex"><span class="text-purple-400 mr-2">name:</span> <span>fintech-core-v2</span></div>
+                                <div class="pl-4 flex"><span class="text-purple-400 mr-2">compliance:</span> <span class="text-yellow-400">["SOC2", "ISO27001"]</span></div>
+                                <div class="flex"><span class="text-brand-blue mr-2">spec:</span></div>
+                                <div class="pl-4 flex"><span class="text-purple-400 mr-2">encryption:</span> <span class="text-brand-sky">AES-256-GCM</span></div>
+                                <div class="pl-4 flex"><span class="text-purple-400 mr-2">replicas:</span> <span class="text-brand-sky">auto-scale</span></div>
+                                <div class="mt-4 border-t border-slate-700 pt-2 text-xs text-slate-500">
+                                    > System secure. 0 vulnerabilities detected.
+                                </div>
+                             </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRUST STRIP -->
+    <div class="bg-brand-navy border-b border-slate-800 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <p class="text-center text-sm font-semibold text-slate-500 uppercase tracking-wider mb-6">Integrated with Industry Standards</p>
+            <div class="grid grid-cols-2 gap-8 md:grid-cols-4 lg:grid-cols-4 items-center opacity-60 hover:opacity-100 transition-opacity duration-300">
+                <div class="col-span-1 flex justify-center md:col-span-1"><span class="flex items-center gap-2 text-2xl font-bold text-slate-300"><i class="ph-fill ph-amazon-logo text-3xl"></i> AWS</span></div>
+                <div class="col-span-1 flex justify-center md:col-span-1"><span class="flex items-center gap-2 text-2xl font-bold text-slate-300"><i class="ph-fill ph-microsoft-logo text-3xl"></i> Azure</span></div>
+                <div class="col-span-1 flex justify-center md:col-span-1"><span class="flex items-center gap-2 text-2xl font-bold text-slate-300"><i class="ph-bold ph-certificate text-3xl"></i> ISO 27001</span></div>
+                <div class="col-span-1 flex justify-center md:col-span-1"><span class="flex items-center gap-2 text-2xl font-bold text-slate-300"><i class="ph-bold ph-shield-check text-3xl"></i> NCA</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- VISION & MISSION -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
+                <div class="relative">
+                    <div class="absolute -top-6 -left-6 w-12 h-12 bg-brand-sky/10 rounded-full blur-xl"></div>
+                    <h2 class="text-brand-blue font-semibold tracking-wide uppercase text-sm mb-3">Our Vision</h2>
+                    <p class="text-2xl md:text-3xl font-bold text-brand-navy leading-tight">To empower organizations with secure, intelligent, cloud-first digital transformation that accelerates innovation.</p>
+                    <p class="mt-4 text-slate-600 leading-relaxed">We believe in strengthening resilience and creating measurable business impact through technology that is built to last.</p>
+                </div>
+                <div class="relative">
+                     <div class="absolute -top-6 -right-6 w-12 h-12 bg-brand-blue/10 rounded-full blur-xl"></div>
+                    <h2 class="text-brand-blue font-semibold tracking-wide uppercase text-sm mb-3">Our Mission</h2>
+                    <p class="text-lg md:text-xl font-medium text-slate-700 leading-relaxed border-l-4 border-brand-blue pl-6">To deliver trusted, high-quality consulting services across cloud, cybersecurity, data, platforms, and automation—helping our clients modernize operations, unlock the value of their technology investments, and build sustainable digital capabilities.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CAPABILITIES OVERVIEW -->
+    <section id="capabilities" class="py-20 bg-brand-grey border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-base text-brand-blue font-semibold tracking-wide uppercase">Our Expertise</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-brand-navy sm:text-4xl">Comprehensive Digital Capabilities</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Capability 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-lg transition-all border border-slate-100">
+                    <div class="w-12 h-12 bg-blue-50 rounded-lg flex items-center justify-center mb-6 text-brand-blue"><i class="ph-duotone ph-cloud text-3xl"></i></div>
+                    <h3 class="text-xl font-bold text-brand-navy mb-3">Cloud Solutions</h3>
+                    <p class="text-slate-600 text-sm mb-4">Strategy, migration, and optimization across public, private, and hybrid environments.</p>
+                    <ul class="text-sm text-slate-500 space-y-2">
+                        <li class="flex items-center gap-2"><i class="ph-bold ph-check text-brand-sky"></i> Faster time to market</li>
+                        <li class="flex items-center gap-2"><i class="ph-bold ph-check text-brand-sky"></i> Operational agility</li>
+                        <li class="flex items-center gap-2"><i class="ph-bold ph-check text-brand-sky"></i> Future-proof architecture</li>
+                    </ul>
+                </div>
+                <!-- Capability 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-lg transition-all border border-slate-100">
+                    <div class="w-12 h-12 bg-blue-50 rounded-lg flex items-center justify-center mb-6 text-brand-blue"><i class="ph-duotone ph-shield-check text-3xl"></i></div>
+                    <h3 class="text-xl font-bold text-brand-navy mb-3">Cybersecurity & Trust</h3>
+                    <p class="text-slate-600 text-sm mb-4">Identity, data protection, governance, and Zero Trust implementation.</p>
+                    <ul class="text-sm text-slate-500 space-y-2">
+                        <li class="flex items-center gap-2"><i class="ph-bold ph-check text-brand-sky"></i> Reduced cyber risk</li>
+                        <li class="flex items-center gap-2"><i class="ph-bold ph-check text-brand-sky"></i> Stronger compliance</li>
+                        <li class="flex items-center gap-2"><i class="ph-bold ph-check text-brand-sky"></i> Secure hybrid operations</li>
+                    </ul>
+                </div>
+                <!-- Capability 3 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-lg transition-all border border-slate-100">
+                    <div class="w-12 h-12 bg-blue-50 rounded-lg flex items-center justify-center mb-6 text-brand-blue"><i class="ph-duotone ph-brain text-3xl"></i></div>
+                    <h3 class="text-xl font-bold text-brand-navy mb-3">Data & AI</h3>
+                    <p class="text-slate-600 text-sm mb-4">Modern data platforms, advanced analytics, machine learning, and AI automation.</p>
+                    <ul class="text-sm text-slate-500 space-y-2">
+                        <li class="flex items-center gap-2"><i class="ph-bold ph-check text-brand-sky"></i> Data-driven decisions</li>
+                        <li class="flex items-center gap-2"><i class="ph-bold ph-check text-brand-sky"></i> Predictive capabilities</li>
+                        <li class="flex items-center gap-2"><i class="ph-bold ph-check text-brand-sky"></i> Automated insights</li>
+                    </ul>
+                </div>
+                <!-- Capability 4 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-lg transition-all border border-slate-100 lg:col-start-1 lg:col-end-2 lg:row-start-2">
+                    <div class="w-12 h-12 bg-blue-50 rounded-lg flex items-center justify-center mb-6 text-brand-blue"><i class="ph-duotone ph-buildings text-3xl"></i></div>
+                    <h3 class="text-xl font-bold text-brand-navy mb-3">Enterprise Platforms</h3>
+                    <p class="text-slate-600 text-sm mb-4">Implementation and optimization of ERP, CRM, and HR systems.</p>
+                    <ul class="text-sm text-slate-500 space-y-2">
+                        <li class="flex items-center gap-2"><i class="ph-bold ph-check text-brand-sky"></i> Streamlined operations</li>
+                        <li class="flex items-center gap-2"><i class="ph-bold ph-check text-brand-sky"></i> Reliable applications</li>
+                    </ul>
+                </div>
+                <!-- Capability 5 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-lg transition-all border border-slate-100 lg:col-start-2 lg:col-end-3 lg:row-start-2">
+                    <div class="w-12 h-12 bg-blue-50 rounded-lg flex items-center justify-center mb-6 text-brand-blue"><i class="ph-duotone ph-robot text-3xl"></i></div>
+                    <h3 class="text-xl font-bold text-brand-navy mb-3">Business Automation</h3>
+                    <p class="text-slate-600 text-sm mb-4">RPA, intelligent automation, and process redesign to optimize workflows.</p>
+                    <ul class="text-sm text-slate-500 space-y-2">
+                        <li class="flex items-center gap-2"><i class="ph-bold ph-check text-brand-sky"></i> Reduced costs</li>
+                        <li class="flex items-center gap-2"><i class="ph-bold ph-check text-brand-sky"></i> Increased accuracy</li>
+                    </ul>
+                </div>
+                 <!-- Contact Box -->
+                 <div class="bg-brand-navy p-8 rounded-xl shadow-lg border border-slate-700 flex flex-col justify-center items-center text-center lg:col-start-3 lg:col-end-4 lg:row-start-2">
+                    <h3 class="text-xl font-bold text-white mb-2">Need a Custom Solution?</h3>
+                    <p class="text-slate-400 text-sm mb-6">Our architects are ready to design a roadmap tailored to your industry.</p>
+                    <a href="#" class="inline-flex justify-center items-center px-6 py-2 border border-transparent text-sm font-semibold rounded-lg text-brand-navy bg-white hover:bg-brand-sky transition-colors">Talk to an Expert</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIFFERENTIATORS GRID -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-base text-brand-blue font-semibold tracking-wide uppercase">Why InnovaSys?</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-brand-navy sm:text-4xl">Core Differentiators</p>
+                <p class="mt-4 max-w-2xl text-xl text-slate-500 mx-auto">A combination of deep technical expertise, industry knowledge, and a customer-first delivery approach.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-slate-50 p-8 rounded-2xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 border border-slate-100 group">
+                    <div class="w-14 h-14 bg-white shadow-sm rounded-xl flex items-center justify-center mb-6 group-hover:bg-brand-blue transition-colors"><i class="ph-duotone ph-lock-key text-3xl text-brand-blue group-hover:text-white transition-colors"></i></div>
+                    <h3 class="text-lg font-bold text-brand-navy mb-3">Deep Cloud Security</h3>
+                    <p class="text-slate-600 leading-relaxed text-sm">Aligned with ISO 27001, NCA, SAMA, GDPR, and PCI-DSS to ensure regulated industries stay compliant.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="bg-slate-50 p-8 rounded-2xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 border border-slate-100 group">
+                    <div class="w-14 h-14 bg-white shadow-sm rounded-xl flex items-center justify-center mb-6 group-hover:bg-brand-blue transition-colors"><i class="ph-duotone ph-certificate text-3xl text-brand-blue group-hover:text-white transition-colors"></i></div>
+                    <h3 class="text-lg font-bold text-brand-navy mb-3">Multi-Cloud Certified</h3>
+                    <p class="text-slate-600 leading-relaxed text-sm">Consultants certified across AWS, Google Cloud, and Azure bringing hands-on cloud-native design patterns.</p>
+                </div>
+                <!-- Card 3 -->
+                <div id="industries" class="bg-slate-50 p-8 rounded-2xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 border border-slate-100 group">
+                    <div class="w-14 h-14 bg-white shadow-sm rounded-xl flex items-center justify-center mb-6 group-hover:bg-brand-blue transition-colors"><i class="ph-duotone ph-factory text-3xl text-brand-blue group-hover:text-white transition-colors"></i></div>
+                    <h3 class="text-lg font-bold text-brand-navy mb-3">Industry Specialized</h3>
+                    <div class="text-slate-600 leading-relaxed text-xs space-y-1 font-medium">
+                        <p>• Oil & Gas</p>
+                        <p>• Banking & Financial Services</p>
+                        <p>• Telecommunication</p>
+                        <p>• Government & Public Sector</p>
+                        <p>• Retail & Manufacturing</p>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="bg-slate-50 p-8 rounded-2xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 border border-slate-100 group">
+                    <div class="w-14 h-14 bg-white shadow-sm rounded-xl flex items-center justify-center mb-6 group-hover:bg-brand-blue transition-colors"><i class="ph-duotone ph-git-branch text-3xl text-brand-blue group-hover:text-white transition-colors"></i></div>
+                    <h3 class="text-lg font-bold text-brand-navy mb-3">Proven Frameworks</h3>
+                    <p class="text-slate-600 leading-relaxed text-sm">Structured methodologies ensuring predictable outcomes, supported by automation and governance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- METHODOLOGY -->
+    <section id="methodology" class="py-20 bg-brand-navy text-white relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-10 mix-blend-soft-light pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-brand-sky font-semibold tracking-wide uppercase text-sm mb-2">How We Work</h2>
+                <h3 class="text-3xl font-extrabold tracking-tight">Structured for Success</h3>
+                <p class="mt-4 text-slate-400 max-w-2xl mx-auto">A clear, transparent delivery approach that minimizes risk and maximizes value.</p>
+            </div>
+            <div class="relative">
+                <div class="hidden lg:block absolute top-12 left-0 w-full h-1 bg-slate-700 -z-10"></div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
+                    <!-- Step 1 -->
+                    <div class="relative flex flex-col items-center text-center group">
+                        <div class="w-24 h-24 rounded-full bg-slate-800 border-4 border-brand-navy group-hover:border-brand-sky transition-colors flex items-center justify-center mb-6 z-10"><i class="ph-duotone ph-binoculars text-4xl text-brand-blue group-hover:text-brand-sky"></i></div>
+                        <h4 class="text-xl font-bold mb-2">1. Discover</h4>
+                        <p class="text-sm text-slate-400">Understand priorities, constraints, and desired outcomes.</p>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="relative flex flex-col items-center text-center group">
+                        <div class="w-24 h-24 rounded-full bg-slate-800 border-4 border-brand-navy group-hover:border-brand-sky transition-colors flex items-center justify-center mb-6 z-10"><i class="ph-duotone ph-chart-bar text-4xl text-brand-blue group-hover:text-brand-sky"></i></div>
+                        <h4 class="text-xl font-bold mb-2">2. Assess</h4>
+                        <p class="text-sm text-slate-400">Identify gaps in cloud readiness, security, and data maturity.</p>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="relative flex flex-col items-center text-center group">
+                        <div class="w-24 h-24 rounded-full bg-slate-800 border-4 border-brand-navy group-hover:border-brand-sky transition-colors flex items-center justify-center mb-6 z-10"><i class="ph-duotone ph-compass-tool text-4xl text-brand-blue group-hover:text-brand-sky"></i></div>
+                        <h4 class="text-xl font-bold mb-2">3. Architect</h4>
+                        <p class="text-sm text-slate-400">Design scalable, secure, and cost-optimized architectures.</p>
+                    </div>
+                    <!-- Step 4 -->
+                    <div class="relative flex flex-col items-center text-center group">
+                        <div class="w-24 h-24 rounded-full bg-slate-800 border-4 border-brand-navy group-hover:border-brand-sky transition-colors flex items-center justify-center mb-6 z-10"><i class="ph-duotone ph-rocket-launch text-4xl text-brand-blue group-hover:text-brand-sky"></i></div>
+                        <h4 class="text-xl font-bold mb-2">4. Implement</h4>
+                        <p class="text-sm text-slate-400">Deploy and migrate using repeatable patterns and frameworks.</p>
+                    </div>
+                    <!-- Step 5 -->
+                    <div class="relative flex flex-col items-center text-center group">
+                        <div class="w-24 h-24 rounded-full bg-slate-800 border-4 border-brand-navy group-hover:border-brand-sky transition-colors flex items-center justify-center mb-6 z-10"><i class="ph-duotone ph-gear text-4xl text-brand-blue group-hover:text-brand-sky"></i></div>
+                        <h4 class="text-xl font-bold mb-2">5. Operate</h4>
+                        <p class="text-sm text-slate-400">Continuous support, monitoring, optimization, and governance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICE BUNDLES (ACCELERATORS) -->
+    <section id="accelerators" class="py-24 bg-slate-900 relative overflow-hidden border-t border-slate-800">
+        <div class="absolute bottom-0 left-0 w-[500px] h-[500px] bg-brand-blue/5 rounded-full blur-[100px] pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="md:flex md:justify-between md:items-end mb-16">
+                <div class="max-w-2xl">
+                    <h2 class="text-brand-sky font-semibold tracking-wide uppercase text-sm mb-2">Service Bundles</h2>
+                    <h3 class="text-3xl md:text-4xl font-extrabold text-white tracking-tight">Accelerators & Packages</h3>
+                    <p class="mt-4 text-lg text-slate-400 font-light">Pre-defined accelerators to achieve value quickly while following best practices.</p>
+                </div>
+                <div class="mt-6 md:mt-0">
+                    <a href="#" class="inline-flex items-center text-white hover:text-brand-sky font-semibold transition-colors">View Pricing <i class="ph-bold ph-arrow-right ml-2"></i></a>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Bundle 1 -->
+                <div class="group relative bg-slate-800/50 backdrop-blur-sm rounded-2xl p-8 border border-slate-700 hover:border-brand-blue transition-all duration-300 hover:shadow-glow">
+                    <div class="absolute top-0 right-0 p-6 opacity-10 group-hover:opacity-20 transition-opacity"><i class="ph-fill ph-cloud-arrow-up text-8xl text-brand-blue"></i></div>
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 rounded-lg bg-brand-blue/20 flex items-center justify-center text-brand-sky"><i class="ph-duotone ph-fast-forward text-2xl"></i></div>
+                        <h4 class="text-xl font-bold text-white">Cloud Migration Accelerator</h4>
+                    </div>
+                    <div class="space-y-4"><p class="text-slate-300 text-sm leading-relaxed">Fast-track modernization with repeatable patterns, automated assessments, migration toolkits, and secure landing zones.</p></div>
+                </div>
+                <!-- Bundle 2 -->
+                <div class="group relative bg-slate-800/50 backdrop-blur-sm rounded-2xl p-8 border border-slate-700 hover:border-brand-blue transition-all duration-300 hover:shadow-glow">
+                    <div class="absolute top-0 right-0 p-6 opacity-10 group-hover:opacity-20 transition-opacity"><i class="ph-fill ph-shield-check text-8xl text-brand-blue"></i></div>
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 rounded-lg bg-brand-blue/20 flex items-center justify-center text-brand-sky"><i class="ph-duotone ph-lock-key text-2xl"></i></div>
+                        <h4 class="text-xl font-bold text-white">Zero Trust Starter Package</h4>
+                    </div>
+                    <div class="space-y-4"><p class="text-slate-300 text-sm leading-relaxed">A practical, step-by-step approach to identity hardening, access control, security monitoring, and trust-based enforcement.</p></div>
+                </div>
+                <!-- Bundle 3 -->
+                <div class="group relative bg-slate-800/50 backdrop-blur-sm rounded-2xl p-8 border border-slate-700 hover:border-brand-blue transition-all duration-300 hover:shadow-glow">
+                    <div class="absolute top-0 right-0 p-6 opacity-10 group-hover:opacity-20 transition-opacity"><i class="ph-fill ph-database text-8xl text-brand-blue"></i></div>
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 rounded-lg bg-brand-blue/20 flex items-center justify-center text-brand-sky"><i class="ph-duotone ph-database text-2xl"></i></div>
+                        <h4 class="text-xl font-bold text-white">Data Modernization Jumpstart</h4>
+                    </div>
+                    <div class="space-y-4"><p class="text-slate-300 text-sm leading-relaxed">Establish a modern data platform for analytics, AI, and operational intelligence. Unlock strategic value from your data.</p></div>
+                </div>
+                <!-- Bundle 4 -->
+                <div class="group relative bg-slate-800/50 backdrop-blur-sm rounded-2xl p-8 border border-slate-700 hover:border-brand-blue transition-all duration-300 hover:shadow-glow">
+                    <div class="absolute top-0 right-0 p-6 opacity-10 group-hover:opacity-20 transition-opacity"><i class="ph-fill ph-robot text-8xl text-brand-blue"></i></div>
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 rounded-lg bg-brand-blue/20 flex items-center justify-center text-brand-sky"><i class="ph-duotone ph-brain text-2xl"></i></div>
+                        <h4 class="text-xl font-bold text-white">AI Use Case Factory</h4>
+                    </div>
+                    <div class="space-y-4"><p class="text-slate-300 text-sm leading-relaxed">Rapid design, prototyping, and deployment of AI-driven use cases for automation, prediction, and optimization.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-brand-navy border-t border-slate-800 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-2"><span class="text-2xl font-bold text-white tracking-tight">Innova<span class="text-brand-blue">Sys</span></span></div>
+            <p class="text-slate-500 text-sm">&copy; 2024 InnovaSys Consulting. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Script Loaded Externally -->
+    <script src="js/main.js"></script>
+</body>
+</html>
